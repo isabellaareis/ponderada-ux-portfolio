@@ -28,6 +28,10 @@ body{
   padding:20px;
 }
 
+a {
+  text-decoration: none;
+}
+
 /* CONTAINER */
 
 .container{
@@ -277,8 +281,8 @@ button:active{
   background:
     linear-gradient(
       180deg,
-      rgba(246, 245, 249, 0.96),
-      rgba(246, 245, 249, 0.96)
+      rgba(226, 226, 226, 0.96),
+      rgba(224, 224, 224, 0.96)
     );
   border:1px solid rgba(255,255,255,0.7);
   backdrop-filter:blur(18px);
@@ -426,8 +430,8 @@ button:active{
   background:
     linear-gradient(
       180deg,
-      rgba(246, 245, 249, 0.96),
-      rgba(246, 245, 249, 0.96)
+      rgba(226, 226, 226, 0.96),
+      rgba(224, 224, 224, 0.96)
   );
 }
 
@@ -435,10 +439,11 @@ button:active{
   background:
     linear-gradient(
       180deg,
-      rgba(246, 245, 249, 0.96),
-      rgba(246, 245, 249, 0.96)
+      rgba(226, 226, 226, 0.96),
+      rgba(224, 224, 224, 0.96)
   );
 }
+
 
 /* ANIMAÇÃO */
 
@@ -457,23 +462,23 @@ button:active{
 
 /* GENERAL TITLES */
 
-.about h3,
+#about h3,
 .experience h3,
-.projects h3,
+#projects h3,
 .services h3,
 .testimonials h3,
-.contact h3{
+#contact h3{
   font-size:clamp(32px,2.4vw,52px);
   margin-bottom:28px;
 }
 
 /* ABOUT */
 
-.about{
+#about{
   margin-bottom:120px;
 }
 
-.about p{
+#about p{
   max-width:900px;
   font-size:19px;
   line-height:1.9;
@@ -602,7 +607,7 @@ button:active{
 
 /* PROJECTS */
 
-.projects{
+#projects{
   margin-bottom:120px;
 }
 
@@ -819,11 +824,11 @@ button:active{
 
 /* CONTACT */
 
-.contact{
+#contact{
   margin-bottom:100px;
 }
 
-.contact p{
+#contact p{
   max-width:850px;
   font-size:18px;
   line-height:1.8;

@@ -18,12 +18,14 @@
       <header class="navbar">
         <div class="nav-left">
           <a href="#">Home</a>
-          <a href="#">Sobre</a>
-          <a href="#">Projetos</a>
-          <a href="#">Contato</a>
+          <a href="#about">Sobre</a>
+          <a href="#projects">Projetos</a>
+          <a href="#contact">Contato</a>
         </div>
 
-        <button class="call-btn">Linkedin</button>
+        <a class="call-btn" href="https://www.linkedin.com/in/isabella-cristina-reis-de-arruda-13588a334?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">
+          LinkedIn
+        </a>
       </header>
 
       <!-- HERO -->
@@ -133,7 +135,7 @@
       </section>
 
       <!-- ABOUT -->
-      <section class="about">
+      <section id="about">
         <h3>Sobre</h3>
 
         <p>
@@ -184,7 +186,7 @@
       </section>
 
       <!-- PROJECTS -->
-      <section class="projects">
+      <section id="projects">
         <div class="projects-title">
           <span>✦ ✦ ✦</span>
           <h3>Eis o que tenho feito.</h3>
@@ -204,7 +206,7 @@
               coreografia visual única.
             </p>
 
-            <button>Ver Projeto</button>
+            <a href="https://isabellaareis.github.io/OVA-scroll-slider/" target="_blank"><button>Ver Projeto</button></a>
           </div>
         </div>
 
@@ -221,7 +223,7 @@
               interação e harmonia visual.
             </p>
 
-            <button>Ver Projeto</button>
+            <a href="https://github.com/isabellaareis/iphone17_landingPage_React" target="_blank"><button>Ver Projeto</button></a>
           </div>
         </div>
       </section>
@@ -319,7 +321,7 @@
       </section>
 
       <!-- CONTACT -->
-      <section class="contact">
+      <section id="contact">
         <h3>Entre em contato</h3>
 
         <p>
@@ -345,12 +347,15 @@
 
     <script>
       const revealItems = document.querySelectorAll(
-        ".hero, .showcase, .about, .experience, .projects-title, .project-card, .services, .service-card, .contact, .footer, .exp-row, .polaroid"
+        ".hero, .showcase, .about, .experience, .projects-title, .project-card, .services, .service-card, .contact, .footer, .exp-row, .polaroid",
       );
 
       revealItems.forEach((item, index) => {
         item.classList.add("reveal");
-        item.style.setProperty("--reveal-delay", `${Math.min(index * 45, 220)}ms`);
+        item.style.setProperty(
+          "--reveal-delay",
+          `${Math.min(index * 45, 220)}ms`,
+        );
 
         if (item.classList.contains("rotate-left")) {
           item.classList.add("from-left");
@@ -373,7 +378,7 @@
         {
           threshold: 0.16,
           rootMargin: "0px 0px -70px 0px",
-        }
+        },
       );
 
       revealItems.forEach((item) => observer.observe(item));
